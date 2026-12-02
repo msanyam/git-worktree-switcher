@@ -493,7 +493,7 @@ _cdw_create() {
 
 typeset -gA _cdw_handlers
 _cdw_handlers=(
-    bspace _cdw_delete
+    d _cdw_delete
 )
 
 _cdw_main() {
@@ -514,7 +514,7 @@ _cdw_main() {
             { printf '[+ new worktree]\n'; PATH="$_CDW_PATH" git worktree list; } \
             | PATH="$_CDW_PATH" fzf \
                 --expect="${(kj:,:)_cdw_handlers}" \
-                --header='Enter: cd/create  ⌫: delete' \
+                --header='Enter: cd/create  d: delete' \
                 --height=40% \
                 --reverse \
                 --no-info
@@ -536,7 +536,7 @@ _cdw_main() {
         handler_rc=0
 
         if [[ $selected == '[+ new worktree]' ]]; then
-            [[ $key == 'bspace' ]] && return 0
+            [[ $key == 'd' ]] && return 0
             _cdw_create "$main_path"
             handler_rc=$?
         else
