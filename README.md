@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/36807d45-ed0e-4c13-b9d2-ee9779192a6a
 
 - **Switch worktrees** — fuzzy-search and `cd` into any worktree instantly
 - **Create worktrees** — select `[+ new worktree]`, type a branch name, and the worktree is created and checked out under `<repo>/.worktrees/<branch>`
-- **Delete worktrees** — press Backspace on any worktree to remove it (with confirmation prompt)
+- **Delete worktrees** — press `d` on any worktree to remove it (with confirmation prompt)
 - **Delete branch on worktree removal** — optionally delete the linked branch when removing a worktree (configurable via `.cdwrc`)
 - **Protected main worktree** — the main worktree can never be deleted
 - **Uncommitted-change safety** — prompts for force-remove confirmation when a worktree has uncommitted or untracked changes
@@ -73,7 +73,7 @@ cdw
 | Type / arrow keys | Filter and navigate worktrees |
 | **Enter** | `cd` into the selected worktree |
 | **Enter** on `[+ new worktree]` | Prompt for a branch name, create the worktree, and `cd` into it |
-| **Backspace** | Delete the selected worktree (confirmation required) |
+| **d** | Delete the selected worktree (confirmation required) |
 | **Esc** | Close and reopen the picker (from branch name prompt); cancel from fzf |
 | **Ctrl-C** | Cancel |
 
